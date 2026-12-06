@@ -1,0 +1,36 @@
+name: Bug Report
+description: Report a bug, visual glitch, or crash in the mod
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows
+        - Android (64-bit)
+        - Android (32-bit)
+        - macOS
+        - iOS
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: GD, Geode, & Mod Version
+      placeholder: "e.g., GD 2.2091, Geode v5.11.2, Mod v1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug and how to reproduce it.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Crash Log / Geode Log
+      description: Drag and drop your latest `.log` or crash file from `geode/logs` or `geode/crashlogs`.
